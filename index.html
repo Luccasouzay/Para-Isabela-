@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Isabela ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;900&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="snow" id="snow"></div>
+    
+    <div class="container">
+        <h1>Para Isabela <span class="heart">💜</span></h1>
+        <div class="flowers">🌹✨🌷</div>
+        <h2>Um recado especial</h2>
+        
+        <div class="message">
+            <p>Olá Isabela! Esta página foi feita com muito carinho para você. Quero que você saiba o quanto você é especial e importante.</p>
+        </div>
+
+        <!-- Galeria de Fotos -->
+        <div class="gallery-section">
+            <h3 class="section-title">📸 Nossos Momentos</h3>
+            <p style="color: #666; margin-bottom: 1rem;">Clique para adicionar ou visualizar fotos</p>
+            <div class="gallery-grid" id="photoGallery">
+                <div class="photo-slot" onclick="addPhoto(this)">
+                    <input type="file" accept="image/*" style="display:none;" onchange="handlePhotoUpload(this)">
+                    <div class="photo-placeholder">📷</div>
+                </div>
+                <div class="photo-slot" onclick="addPhoto(this)">
+                    <input type="file" accept="image/*" style="display:none;" onchange="handlePhotoUpload(this)">
+                    <div class="photo-placeholder">📷</div>
+                </div>
+                <div class="photo-slot" onclick="addPhoto(this)">
+                    <input type="file" accept="image/*" style="display:none;" onchange="handlePhotoUpload(this)">
+                    <div class="photo-placeholder">📷</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Textos de Reconciliação -->
+        <div class="reconciliation-section">
+            <h3 class="section-title">💜 Mensagens do Coração</h3>
+            
+            <div class="reconciliation-text">
+                Se eu pudesse voltar no tempo, mudaria cada palavra que te magoou.<br>
+                <strong>Você é muito mais valiosa do que qualquer orgulho.</strong>
+            </div>
+
+            <div class="reconciliation-text">
+                Eu errei, reconheço isso. Mas uma coisa eu tenho certeza:<br>
+                <strong>Você é a pessoa mais importante da minha vida.</strong>
+            </div>
+
+            <div class="reconciliation-text">
+                Nenhuma distância ou desentendimento apaga o que sinto por você.<br>
+                <strong>Minha vida só faz sentido com você ao meu lado.</strong>
+            </div>
+
+            <div class="reconciliation-text">
+                Perdão é o que eu mais peço, e você é quem eu mais preciso.<br>
+                <strong>Por favor, me dê mais uma chance de te fazer feliz.</strong>
+            </div>
+
+            <div class="reconciliation-text">
+                Isabela, você completa minha vida de um jeito que ninguém mais poderia.<br>
+                <strong>Eu amo você. Sempre vou amar você. 💜</strong>
+            </div>
+        </div>
+
+        <div class="audio-player">
+            <h3 style="color: white; margin-bottom: 1rem;">🎵 Ouça com carinho</h3>
+            <audio controls style="width: 100%;">
+                <source src="assets/music/isabela-song.mp3" type="audio/mpeg">
+                Seu navegador não suporta o elemento de áudio.
+            </audio>
+            <div class="audio-info">
+                <i class="fas fa-headphones"></i> Use fones de ouvido para a melhor experiência
+            </div>
+        </div>
+
+        <p style="margin-top: 2rem; color: #666; font-style: italic;">
+            Com amor e carinho 💜
+        </p>
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
+
